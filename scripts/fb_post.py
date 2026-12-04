@@ -129,6 +129,14 @@ def post_video(item):
     return r["id"], "video"
 
 
+def same_caption(a, b):
+    """Captions match even if one uses the Whatnot invite link and the other the old profile link."""
+    def n(t):
+        t = (t or "").replace("whatnot.com/invite/outta_nowhere_cards", "whatnot.com/user/outta_nowhere_cards")
+        return " ".join(t.split()).lower()
+    return bool(a) and n(a) == n(b)
+
+
 def main():
     if "--check" in sys.argv:
         sys.exit(0 if check() else 1)
@@ -154,7 +162,7 @@ def main():
         recent = [d for d in posted if d.get("posted_at") and now() - dt.datetime.fromisoformat(d["posted_at"]) < dt.timedelta(hours=24)]
         if not item.get("file_url") or not item.get("description"):
             out.update(status="failed", error="request needs file_url and description")
-        elif any(d.get("file_url") == item["file_url"] or d.get("description") == item["description"] for d in posted):
+        elif any(d.get("file_url") == item["file_url"] or same_caption(d.get("description"), item["description"]) for d in posted):
             out.update(status="skipped", error="duplicate: this video or caption was already posted")
         elif len(recent) >= MAX_PER_DAY:
             print(f"Daily safety cap reached ({MAX_PER_DAY} posts in 24h); leaving {item['id']} queued.")

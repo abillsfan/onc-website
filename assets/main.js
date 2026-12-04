@@ -3,7 +3,7 @@
    Paste your real links here. Every button on the site updates.
    ========================================================= */
 var ONC_LINKS = {
-  whatnot:  "https://www.whatnot.com/user/outta_nowhere_cards",
+  whatnot:  "https://www.whatnot.com/invite/outta_nowhere_cards",
   facebook: "https://www.facebook.com/profile.php?id=61593196346193"
 };
 

@@ -56,7 +56,7 @@ $hi = $first !== '' ? "Hey $first," : 'Hey,';
 $welcome = "$hi\n\n"
          . "You're on the Outta Nowhere Cards show-alert list. You'll get an email when we put a new show on the "
          . "calendar, and another the second we go live on Whatnot.\n\n"
-         . "Follow the shows:  https://www.whatnot.com/user/outta_nowhere_cards\n"
+         . "Follow the shows:  https://www.whatnot.com/invite/outta_nowhere_cards\n"
          . "Website:           " . ONC_SITE . "/\n"
          . "Facebook:          https://www.facebook.com/profile.php?id=61593196346193\n\n"
          . "- Outta Nowhere Cards"
