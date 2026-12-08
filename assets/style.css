@@ -52,6 +52,8 @@ a{color:var(--blue-hi)}
 .btn-blue{background:linear-gradient(180deg,var(--blue-hi),var(--blue));color:#fff;border-color:rgba(255,255,255,.25);box-shadow:0 8px 30px var(--blue-glow)}
 .btn-blue:hover{transform:skewX(-8deg) translateY(-2px);box-shadow:0 12px 40px var(--blue-glow)}
 .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn-tiktok{background:#000;color:#fff;border-color:rgba(255,255,255,.25);box-shadow:-3px 0 0 #25f4ee,3px 0 0 #fe2c55,0 8px 30px rgba(254,44,85,.25)}
+.btn-tiktok:hover{transform:skewX(-8deg) translateY(-2px);box-shadow:-4px 0 0 #25f4ee,4px 0 0 #fe2c55,0 12px 38px rgba(254,44,85,.35)}
 .btn-row{display:flex;flex-wrap:wrap;gap:16px;margin-top:28px}
 .btn-row.center{justify-content:center}
 .live-dot{width:.6em;height:.6em;border-radius:50%;background:#ff2b2b;box-shadow:0 0 0 0 rgba(255,43,43,.7);animation:pulse 1.6s infinite}
