@@ -105,6 +105,16 @@ def main():
     except Exception:
         old = {}
     old_ends = {i.get("id"): i.get("ends") for i in old.get("items", [])}
+
+    def keep_old_end(oid):
+        # Good 'Til Cancelled listings have no end date from eBay; keep the old placeholder only
+        # while it's still more than a day out, otherwise the site hides a live card when it passes
+        # (Dec 10 2026: 4 Buy It Now cards vanished when their 30-day placeholders ran out).
+        o = old_ends.get(oid)
+        try:
+            return bool(o) and datetime.fromisoformat(o.replace("Z", "+00:00")) > datetime.now(timezone.utc) + timedelta(days=1)
+        except ValueError:
+            return False
     tok = token(cid, secret)
     seen, items = set(), []
     for cat in CATEGORIES:
@@ -112,7 +122,7 @@ def main():
         print(f"::notice::category {cat}: {len(found)} listings")
         for s in found:
             it = convert(s)
-            if not s.get("itemEndDate") and old_ends.get(it["id"]):
+            if not s.get("itemEndDate") and keep_old_end(it["id"]):
                 it["ends"] = old_ends[it["id"]]  # keep placeholder end date stable between runs
             if it["id"] and it["id"] not in seen:
                 seen.add(it["id"])
@@ -131,7 +141,7 @@ def main():
             continue
         s.setdefault("legacyItemId", oid)
         it = convert(s)
-        if not end and old_ends.get(oid):
+        if not end and keep_old_end(oid):
             it["ends"] = old_ends[oid]
         seen.add(it["id"])
         items.append(it)
