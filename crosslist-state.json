@@ -5,7 +5,7 @@
       "wn_product": "663671566",
       "wn_variant": "0336898c-542a-496d-b98a-3496fcfc6482",
       "title": "2023 Bowman Inception - Auto Juan Guerrero Gold Foil Electricity /50 (AU, RC)",
-      "state": "active",
+      "state": "hidden_error",
       "since": "2026-11-09T00:17:49Z"
     },
     {
@@ -37,7 +37,7 @@
       "wn_product": "665342236",
       "wn_variant": "b46b0015-977d-4229-be28-df4a4e23c14b",
       "title": "2022 Bowman Platinum - Bobby Witt Jr. #51 (RC)",
-      "state": "active",
+      "state": "hidden_error",
       "since": "2026-11-10T11:53:07Z"
     },
     {
@@ -53,7 +53,7 @@
       "wn_product": "665343830",
       "wn_variant": "48a788ca-1a60-4610-b901-2d627d61675d",
       "title": "Topps Chrome Platinum Mike Yastrzemski Platinum Parallel Kansas City Royals",
-      "state": "active",
+      "state": "hidden_error",
       "since": "2026-11-10T11:58:43Z"
     },
     {
@@ -61,7 +61,7 @@
       "wn_product": "665344725",
       "wn_variant": "af3dd92f-f093-40a8-ba51-1c66be1a7675",
       "title": "2026 Topps Paul Skenes Perennial All-Stars #PAS-20 Pirates 35/50",
-      "state": "active",
+      "state": "hidden_error",
       "since": "2026-11-10T12:01:33Z"
     },
     {
@@ -78,7 +78,7 @@
       "wn_product": "696701145",
       "wn_variant": "4bdead39-46bb-47bd-8505-533879b04424",
       "title": "Topps 2026 Chrome Nick Bosa #262 San Francisco 49ers Gold Parallel /50",
-      "state": "active",
+      "state": "hidden_error",
       "since": "2026-12-04T22:38:44Z"
     },
     {
@@ -86,7 +86,7 @@
       "wn_product": "708292711",
       "wn_variant": "978fcdff-a1a7-4ee5-a55b-a8b016963692",
       "title": "2026 Topps Chrome Update - Anthony Volpe #AC-AV Yellow /275 (AU)",
-      "state": "active",
+      "state": "hidden_error",
       "since": "2026-12-16T00:36:47Z"
     },
     {
@@ -100,7 +100,7 @@
   ],
   "last_product_scan": "2026-12-17T00:00:58Z",
   "last_order_check": "2026-12-17T08:17:49Z",
-  "last_run": "2026-12-17T08:17:49Z",
+  "last_run": "2026-12-17T10:17:53Z",
   "not_crosslisted": {
     "327426245178": "already has bids",
     "327434138954": "no Buy It Now price"
