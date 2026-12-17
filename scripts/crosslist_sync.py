@@ -22,7 +22,7 @@ Secrets (repository secrets, never printed): EBAY_CLIENT_ID, EBAY_CLIENT_SECRET,
 WHATNOT_API_TOKEN. State (links + what the sync did) lives in crosslist-state.json on the
 "crosslist-state" branch so state commits don't redeploy the website. No buyer details are stored.
 """
-import base64, json, math, os, sys, time, urllib.error, urllib.parse, urllib.request
+import base64, http.client, json, math, os, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
@@ -63,6 +63,28 @@ def whatnot_price(ebay_bin, markup):
 def problem(msg):
     print("::error::" + msg)
     problems.append(msg)
+
+
+# Waits (seconds) before retrying eBay after a dropped connection or eBay server error. Shared by the whole
+# run, so a real outage adds about a minute, not a minute per card (the job is killed at 10 minutes).
+EBAY_RETRY_WAITS = [5, 15, 40]
+
+
+def ebay_fetch(req, retry=True):
+    """Open an eBay request and return the body, retrying temporary failures. Real errors (bad key etc.)
+    are raised right away. Use retry=False for calls that change a listing."""
+    while True:
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return r.read()
+        except (OSError, http.client.HTTPException) as e:  # URLError, HTTPError, resets and timeouts are OSErrors
+            if isinstance(e, urllib.error.HTTPError) and e.code < 500:
+                raise
+            if not retry or not EBAY_RETRY_WAITS:
+                raise
+            wait = EBAY_RETRY_WAITS.pop(0)
+            say(f"- eBay didn't answer ({e}); trying again in {wait}s")
+            time.sleep(wait)
 
 
 # ---------------------------------------------------------------- Whatnot
@@ -151,8 +173,7 @@ class Ebay:
         req = urllib.request.Request(EBAY_API + "/identity/v1/oauth2/token", data=body, headers={
             "Authorization": "Basic " + auth, "Content-Type": "application/x-www-form-urlencoded", "User-Agent": UA})
         try:
-            with urllib.request.urlopen(req, timeout=30) as r:
-                self.token = json.load(r)["access_token"]
+            self.token = json.loads(ebay_fetch(req))["access_token"]
         except urllib.error.HTTPError as e:
             shape = ("starts like a refresh token (v^1.1#)" if refresh.startswith("v^1.1#") else
                      f"does NOT start with v^1.1# (starts with {refresh[:3]!r}, {len(refresh)} chars)")
@@ -166,8 +187,7 @@ class Ebay:
             "X-EBAY-API-SITEID": "0", "X-EBAY-API-COMPATIBILITY-LEVEL": "1349",
             "X-EBAY-API-CALL-NAME": call, "X-EBAY-API-IAF-TOKEN": self.token,
             "Content-Type": "text/xml", "User-Agent": UA})
-        with urllib.request.urlopen(req, timeout=30) as r:
-            root = ET.fromstring(r.read())
+        root = ET.fromstring(ebay_fetch(req, retry=call != "EndItem"))
         ack = root.findtext("e:Ack", "", NS)
         if ack not in ("Success", "Warning"):
             errs = "; ".join(f"{e.findtext('e:ErrorCode', '', NS)} {e.findtext('e:ShortMessage', '', NS)}"
@@ -350,14 +370,17 @@ def main():
             say(f"- eBay {s['id']}: {e['type']}, {e['status']}, bids {e['bids']}, sold {e['sold']} ({e['title'][:60]})")
 
     did = []
+    expected = []  # changes that only undo this script's own "eBay unreachable" hiding, not a missed notification
 
-    def act(desc, fn):
+    def act(desc, fn, undo=False):
         if live:
             # A step that couldn't be done (returns False, e.g. Whatnot token missing a scope) isn't a
             # change: don't count it, or every backup run "catches" it again and fails with an email.
             if fn() is False:
                 return
             did.append(desc)
+            if undo:
+                expected.append(desc)
             say("- DONE: " + desc)
         else:
             say("- WOULD: " + desc)
@@ -583,7 +606,7 @@ def main():
         if l["state"] in ("hidden_error", "hidden_nobin", "hidden_bid"):
             if wn_qty == 0:
                 act(f"put Whatnot copy of {title} back (eBay {eid} open with Buy It Now, no bids)",
-                    lambda l=l: wn.set_qty(l["wn_variant"], 1, "ebay-ok"))
+                    lambda l=l: wn.set_qty(l["wn_variant"], 1, "ebay-ok"), undo=l["state"] == "hidden_error")
             l["state"] = "active"
         elif wn_qty == 0 and l["state"] == "active":
             problem(f"Whatnot copy of {title} is at 0 but no Whatnot order was found. Check it; eBay {eid} left open.")
@@ -621,8 +644,10 @@ def main():
     if did and os.environ.get("GITHUB_OUTPUT"):
         with open(os.environ["GITHUB_OUTPUT"], "a") as f:
             f.write("changed=true\n")
-    if did and reason in ("timer", "schedule"):
-        problem("Instant sync missed this; the backup run caught it: " + "; ".join(did)
+    # Putting back cards hidden by an earlier "eBay unreachable" run is expected, so it doesn't count.
+    missed = [d for d in did if d not in expected]
+    if missed and reason in ("timer", "schedule"):
+        problem("Instant sync missed this; the backup run caught it: " + "; ".join(missed)
                 + ". Everything is fixed now; this is just a heads-up that a notification didn't arrive.")
 
 
