@@ -78,7 +78,7 @@
       "wn_product": "696701145",
       "wn_variant": "4bdead39-46bb-47bd-8505-533879b04424",
       "title": "Topps 2026 Chrome Nick Bosa #262 San Francisco 49ers Gold Parallel /50",
-      "state": "active",
+      "state": "sold_ebay",
       "since": "2026-12-04T22:38:44Z"
     },
     {
@@ -99,8 +99,8 @@
     }
   ],
   "last_product_scan": "2026-12-21T22:18:25Z",
-  "last_order_check": "2026-12-23T02:17:55Z",
-  "last_run": "2026-12-23T02:17:55Z",
+  "last_order_check": "2026-12-23T03:49:14Z",
+  "last_run": "2026-12-23T03:49:14Z",
   "not_crosslisted": {
     "327426245178": "already has bids",
     "327434138954": "no Buy It Now price"
