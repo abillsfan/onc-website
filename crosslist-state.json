@@ -96,11 +96,19 @@
       "title": "Topps Chrome Jeremiah Jackson RC Auto Orange Parallel /25 Orioles",
       "state": "sold_ebay",
       "since": "2026-12-17T00:00:55Z"
+    },
+    {
+      "ebay_id": "327523496111",
+      "wn_product": "718120887",
+      "wn_variant": "39443fc6-4c00-4fc9-9487-b3bb3f3e92b9",
+      "title": "2026 Bowman Chrome Prospect Auto Christian Zazueta #CPA-CZ Mojo Refractor AU, RC",
+      "state": "active",
+      "since": "2026-12-23T23:12:56Z"
     }
   ],
   "last_product_scan": "2026-12-21T22:18:25Z",
-  "last_order_check": "2026-12-23T22:18:05Z",
-  "last_run": "2026-12-23T22:18:05Z",
+  "last_order_check": "2026-12-23T23:12:56Z",
+  "last_run": "2026-12-23T23:12:56Z",
   "not_crosslisted": {
     "327426245178": "already has bids",
     "327434138954": "no Buy It Now price"
