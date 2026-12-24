@@ -112,11 +112,19 @@
       "title": "Karoo (001) OP18-001 Op18: the Dominance of God Regular",
       "state": "active",
       "since": "2026-12-24T00:58:26Z"
+    },
+    {
+      "ebay_id": "327523586435",
+      "wn_product": "718196447",
+      "wn_variant": "74404960-9388-47f9-a0a4-1eae68bfa289",
+      "title": "2026 Bowman Chrome - Prospect Autographs Eduardo Quintero #CPA-EQ (AU, RC)",
+      "state": "active",
+      "since": "2026-12-24T01:04:20Z"
     }
   ],
-  "last_product_scan": "2026-12-23T23:12:59Z",
-  "last_order_check": "2026-12-24T00:58:26Z",
-  "last_run": "2026-12-24T00:58:26Z",
+  "last_product_scan": "2026-12-24T00:58:28Z",
+  "last_order_check": "2026-12-24T01:04:20Z",
+  "last_run": "2026-12-24T01:04:20Z",
   "not_crosslisted": {
     "327426245178": "already has bids",
     "327434138954": "no Buy It Now price"
