@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:08:48Z",
+  "updated": "2026-12-24T23:03:36Z",
   "seller_url": "https://www.ebay.com/sch/i.html?_ssn=cwright181",
   "items": [
     {
@@ -111,6 +111,17 @@
       "buy_it_now": "$2.00",
       "fixed": true,
       "ends": "2027-01-10T00:30:41Z"
+    },
+    {
+      "id": "327525101969",
+      "title": "Trafalgar Law (Illustration Box Vol.6) P-093 One Piece Promotion Cards Foil NM",
+      "url": "https://www.ebay.com/itm/327525101969",
+      "img": "https://i.ebayimg.com/images/g/-Q8AAeSwBn1rLaNb/s-l960.jpg",
+      "price": "$1.39",
+      "bids": 0,
+      "buy_it_now": null,
+      "fixed": false,
+      "ends": "2026-12-31T22:58:31.000Z"
     }
   ]
 }
