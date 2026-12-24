@@ -120,11 +120,19 @@
       "title": "2026 Bowman Chrome - Prospect Autographs Eduardo Quintero #CPA-EQ (AU, RC)",
       "state": "active",
       "since": "2026-12-24T01:04:20Z"
+    },
+    {
+      "ebay_id": "327523628889",
+      "wn_product": "718225209",
+      "wn_variant": "727b7b11-64fc-4fdf-9637-9e9793e662ef",
+      "title": "2026 Topps Chrome UD Munetaka Murakami RC  x2 cards Diamond Impact &Perspectives",
+      "state": "active",
+      "since": "2026-12-24T01:42:25Z"
     }
   ],
-  "last_product_scan": "2026-12-24T00:58:28Z",
-  "last_order_check": "2026-12-24T01:04:20Z",
-  "last_run": "2026-12-24T01:04:20Z",
+  "last_product_scan": "2026-12-24T01:04:23Z",
+  "last_order_check": "2026-12-24T01:42:25Z",
+  "last_run": "2026-12-24T01:42:25Z",
   "not_crosslisted": {
     "327426245178": "already has bids",
     "327434138954": "no Buy It Now price"
