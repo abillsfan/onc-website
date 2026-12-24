@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:03:36Z",
+  "updated": "2026-12-24T23:12:16Z",
   "seller_url": "https://www.ebay.com/sch/i.html?_ssn=cwright181",
   "items": [
     {
@@ -80,6 +80,17 @@
       "ends": "2027-01-23T01:47:10Z"
     },
     {
+      "id": "327525117464",
+      "title": "Mr. 4 & Miss Merry Christmas OP18-051 Op18: the Dominance of God Rare Foil EN",
+      "url": "https://www.ebay.com/itm/327525117464",
+      "img": "https://i.ebayimg.com/images/g/4BUAAeSwq-JrLaWK/s-l960.jpg",
+      "price": "$5.00",
+      "bids": 0,
+      "buy_it_now": null,
+      "fixed": false,
+      "ends": "2026-12-31T23:07:59.000Z"
+    },
+    {
       "id": "327523574292",
       "title": "Karoo (001) OP18-001 Op18: the Dominance of God Regular",
       "url": "https://www.ebay.com/itm/327523574292",
@@ -122,6 +133,39 @@
       "buy_it_now": null,
       "fixed": false,
       "ends": "2026-12-31T22:58:31.000Z"
+    },
+    {
+      "id": "327525111243",
+      "title": "Shirahoshi EB01-057 Eb01: Extra Booster Memorial Collection SR Foil Full Art",
+      "url": "https://www.ebay.com/itm/327525111243",
+      "img": "https://i.ebayimg.com/images/g/3ZEAAeSw4ixrLaQp/s-l960.jpg",
+      "price": "$0.72",
+      "bids": 0,
+      "buy_it_now": null,
+      "fixed": false,
+      "ends": "2026-12-31T23:01:23.000Z"
+    },
+    {
+      "id": "327525113308",
+      "title": "Koala OP05-006 One Piece CCG Op05: Awakening of the New Era Super Rare Foil EN",
+      "url": "https://www.ebay.com/itm/327525113308",
+      "img": "https://i.ebayimg.com/images/g/33IAAeSwUx1rLaSP/s-l960.jpg",
+      "price": "$0.70",
+      "bids": 0,
+      "buy_it_now": null,
+      "fixed": false,
+      "ends": "2026-12-31T23:02:57.000Z"
+    },
+    {
+      "id": "327525114252",
+      "title": "Bandai Lim (037) OP09-037 OP09: Emperors in the New World SR Alt Art Foil",
+      "url": "https://www.ebay.com/itm/327525114252",
+      "img": "https://i.ebayimg.com/images/g/2r0AAeSw8W5rLaT4/s-l960.jpg",
+      "price": "$0.40",
+      "bids": 0,
+      "buy_it_now": null,
+      "fixed": false,
+      "ends": "2026-12-31T23:04:40.000Z"
     }
   ]
 }
