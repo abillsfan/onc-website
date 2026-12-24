@@ -8,7 +8,7 @@ from the eBay developer Production keyset:
 Uses eBay's Browse API with an application token, so no eBay sign-in or user token is needed.
 If eBay errors out, the script exits with a failure and leaves the existing file alone.
 """
-import base64, json, os, sys, urllib.error, urllib.parse, urllib.request
+import base64, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 
 SELLER = "cwright181"
@@ -67,6 +67,11 @@ def money(p):
     return "${:,.2f}".format(float(p["value"]))
 
 
+def sharp(url):
+    """eBay's API hands back a 225px thumbnail; ask for the 960px copy so cards look crisp on the site."""
+    return re.sub(r"/s-l\d+\.", "/s-l960.", url or "")
+
+
 def convert(s):
     opts = s.get("buyingOptions", [])
     auction = "AUCTION" in opts
@@ -86,7 +91,7 @@ def convert(s):
         "id": str(lid),
         "title": s.get("title", ""),
         "url": "https://www.ebay.com/itm/" + str(lid),
-        "img": img,
+        "img": sharp(img),
         "price": price,
         "bids": int(s.get("bidCount") or 0),
         "buy_it_now": buy_it_now,

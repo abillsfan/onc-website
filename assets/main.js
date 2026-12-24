@@ -82,7 +82,11 @@ var ONC_LINKS = {
           a.href = it.url; a.target = "_blank"; a.rel = "noopener";
           a.setAttribute("aria-label", it.title + " on eBay");
           var pic = el("div", "ebay-img");
-          var img = el("img"); img.src = it.img; img.alt = it.title; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
+          var img = el("img"); img.alt = it.title; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
+          // Always show eBay's large photo, never the 225px thumbnail; fall back to the given URL if it's missing
+          var big = String(it.img || "").replace(/\/s-l\d+\./, "/s-l960.");
+          img.onerror = function () { img.onerror = null; if (it.img && it.img !== big) img.src = it.img; else img.src = big.replace("/s-l960.", "/s-l500."); };
+          img.src = big;
           pic.appendChild(img); a.appendChild(pic);
           var body = el("div", "ebay-body");
           body.appendChild(el("h3", null, it.title));
