@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T01:47:12Z",
+  "updated": "2026-12-24T01:56:03Z",
   "seller_url": "https://www.ebay.com/sch/i.html?_ssn=cwright181",
   "items": [
     {
@@ -23,6 +23,17 @@
       "buy_it_now": "$50.00",
       "fixed": true,
       "ends": "2027-01-22T23:17:51Z"
+    },
+    {
+      "id": "327446828691",
+      "title": "2023 Bowman Inception - Auto Juan Guerrero Gold Foil Electricity /50 (AU, RC)",
+      "url": "https://www.ebay.com/itm/327446828691",
+      "img": "https://i.ebayimg.com/images/g/eOcAAeSwFs9qna2U/s-l225.jpg",
+      "price": "$45.00",
+      "bids": 0,
+      "buy_it_now": "$45.00",
+      "fixed": true,
+      "ends": "2027-01-10T00:30:41Z"
     },
     {
       "id": "327449389429",
@@ -59,7 +70,7 @@
     },
     {
       "id": "327523628889",
-      "title": "2026 Topps Chrome UD Munetaka Murakami RC  x2 cards Diamond Impact &Perspectives",
+      "title": "2026 Topps Chrome Update Munetaka Murakami RC Lot x2 Diamond Impact Perspectives",
       "url": "https://www.ebay.com/itm/327523628889",
       "img": "https://i.ebayimg.com/images/g/2fIAAeSwaVBrLHfs/s-l225.jpg",
       "price": "$12.00",
@@ -78,17 +89,6 @@
       "buy_it_now": "$12.00",
       "fixed": false,
       "ends": "2026-12-31T00:58:06.000Z"
-    },
-    {
-      "id": "327446828691",
-      "title": "2023 Bowman Inception - Auto Juan Guerrero Gold Foil Electricity /50 (AU, RC)",
-      "url": "https://www.ebay.com/itm/327446828691",
-      "img": "https://i.ebayimg.com/images/g/eOcAAeSwFs9qna2U/s-l225.jpg",
-      "price": "$2.00",
-      "bids": 0,
-      "buy_it_now": "$2.00",
-      "fixed": true,
-      "ends": "2027-01-10T00:30:41Z"
     },
     {
       "id": "327449388126",
