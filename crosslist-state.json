@@ -152,11 +152,19 @@
       "title": "2026 Topps Chrome Update Samuel Basallo RC Lot of 2 X-Fractor RayWave #USC161",
       "state": "active",
       "since": "2026-12-25T16:57:18Z"
+    },
+    {
+      "ebay_id": "327526207019",
+      "wn_product": "719077415",
+      "wn_variant": "e91042eb-2fa3-40c4-8ee1-9247e6773d2c",
+      "title": "2026 Topps Chrome Football Zay Flowers Aqua Refractor 139/199 #23 Ravens",
+      "state": "active",
+      "since": "2026-12-25T17:00:04Z"
     }
   ],
-  "last_product_scan": "2026-12-25T16:21:51Z",
-  "last_order_check": "2026-12-25T16:57:18Z",
-  "last_run": "2026-12-25T16:57:18Z",
+  "last_product_scan": "2026-12-25T16:57:21Z",
+  "last_order_check": "2026-12-25T17:00:04Z",
+  "last_run": "2026-12-25T17:00:04Z",
   "not_crosslisted": {
     "327426245178": "already has bids",
     "327434138954": "no Buy It Now price"
