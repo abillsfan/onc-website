@@ -160,11 +160,19 @@
       "title": "2026 Topps Chrome Football Zay Flowers Aqua Refractor 139/199 #23 Ravens",
       "state": "active",
       "since": "2026-12-25T17:00:04Z"
+    },
+    {
+      "ebay_id": "327526237388",
+      "wn_product": "719086886",
+      "wn_variant": "7bdb3fc0-d377-4302-98eb-850fd2a966bf",
+      "title": "2025 Panini Absolute Shedeur Sanders Rookie Materials #ARM-SSS RC Relic Browns",
+      "state": "active",
+      "since": "2026-12-25T17:23:13Z"
     }
   ],
   "last_product_scan": "2026-12-25T17:00:07Z",
-  "last_order_check": "2026-12-25T17:09:14Z",
-  "last_run": "2026-12-25T17:09:14Z",
+  "last_order_check": "2026-12-25T17:23:13Z",
+  "last_run": "2026-12-25T17:23:13Z",
   "not_crosslisted": {
     "327426245178": "already has bids",
     "327434138954": "no Buy It Now price"
