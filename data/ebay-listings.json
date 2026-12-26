@@ -1,18 +1,7 @@
 {
-  "updated": "2026-12-26T01:07:14Z",
+  "updated": "2026-12-26T07:02:56Z",
   "seller_url": "https://www.ebay.com/sch/i.html?_ssn=cwright181",
   "items": [
-    {
-      "id": "327510371108",
-      "title": "2026 Topps Chrome Update - Anthony Volpe #AC-AV Yellow /275 (AU)",
-      "url": "https://www.ebay.com/itm/327510371108",
-      "img": "https://i.ebayimg.com/images/g/rSMAAeSw7wVrIdya/s-l960.jpg",
-      "price": "$50.00",
-      "bids": 0,
-      "buy_it_now": "$50.00",
-      "fixed": true,
-      "ends": "2027-01-15T00:41:28Z"
-    },
     {
       "id": "327523496111",
       "title": "2026 Bowman Chrome Prospect Auto Christian Zazueta #CPA-CZ Mojo Refractor AU, RC",
@@ -23,6 +12,17 @@
       "buy_it_now": "$50.00",
       "fixed": true,
       "ends": "2027-01-22T23:17:51Z"
+    },
+    {
+      "id": "327510371108",
+      "title": "2026 Topps Chrome Update - Anthony Volpe #AC-AV Yellow /275 (AU)",
+      "url": "https://www.ebay.com/itm/327510371108",
+      "img": "https://i.ebayimg.com/images/g/rSMAAeSw7wVrIdya/s-l960.jpg",
+      "price": "$47.50",
+      "bids": 0,
+      "buy_it_now": "$47.50",
+      "fixed": true,
+      "ends": "2027-01-15T00:41:28Z"
     },
     {
       "id": "327446828691",
@@ -62,9 +62,9 @@
       "title": "Bobby Witt Jr. #51 (RC) 2022 Bowman Platinum GRADED 9.5",
       "url": "https://www.ebay.com/itm/327449384588",
       "img": "https://i.ebayimg.com/images/g/CiUAAeSwmalq8wUr/s-l960.jpg",
-      "price": "$25.00",
+      "price": "$20.00",
       "bids": 0,
-      "buy_it_now": "$25.00",
+      "buy_it_now": "$20.00",
       "fixed": true,
       "ends": "2027-01-10T00:30:41Z"
     },
@@ -216,9 +216,9 @@
       "title": "Topps Chrome Platinum Mike Yastrzemski Sepia Parallel Kansas City Royals",
       "url": "https://www.ebay.com/itm/327449388126",
       "img": "https://i.ebayimg.com/images/g/jHcAAeSwY39q8waO/s-l960.jpg",
-      "price": "$2.00",
+      "price": "$1.40",
       "bids": 0,
-      "buy_it_now": "$2.00",
+      "buy_it_now": "$1.40",
       "fixed": true,
       "ends": "2027-01-10T00:30:41Z"
     },
