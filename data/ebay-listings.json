@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T16:00:50Z",
+  "updated": "2026-12-26T17:46:38Z",
   "seller_url": "https://www.ebay.com/sch/i.html?_ssn=cwright181",
   "items": [
     {
@@ -23,17 +23,6 @@
       "buy_it_now": "$47.50",
       "fixed": true,
       "ends": "2027-01-15T00:41:28Z"
-    },
-    {
-      "id": "327446828691",
-      "title": "2023 Bowman Inception - Auto Juan Guerrero Gold Foil Electricity /50 (AU, RC)",
-      "url": "https://www.ebay.com/itm/327446828691",
-      "img": "https://i.ebayimg.com/images/g/eOcAAeSwFs9qna2U/s-l960.jpg",
-      "price": "$45.00",
-      "bids": 0,
-      "buy_it_now": "$45.00",
-      "fixed": true,
-      "ends": "2027-01-10T00:30:41Z"
     },
     {
       "id": "327449389429",
@@ -199,6 +188,17 @@
       "buy_it_now": "$3.25",
       "fixed": true,
       "ends": "2027-01-24T17:28:04Z"
+    },
+    {
+      "id": "327446828691",
+      "title": "2023 Bowman Inception - Auto Juan Guerrero Gold Foil Electricity /50 (AU, RC)",
+      "url": "https://www.ebay.com/itm/327446828691",
+      "img": "https://i.ebayimg.com/images/g/eOcAAeSwFs9qna2U/s-l960.jpg",
+      "price": "$3.00",
+      "bids": 0,
+      "buy_it_now": "$3.00",
+      "fixed": true,
+      "ends": "2027-01-10T00:30:41Z"
     },
     {
       "id": "327525121601",
