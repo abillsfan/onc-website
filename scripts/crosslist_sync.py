@@ -161,6 +161,19 @@ class Whatnot:
         if status not in ("applied", "already_applied"):
             raise RuntimeError(f"Whatnot inventory set for {variant_id} returned {status}")
 
+    def put_back(self, product_id, variant_id, qty_now, why):
+        """Undo a hide: quantity back to 1 AND the product back to Active in the shop. Whatnot moves a product
+        to Inactive at quantity 0 and leaves it there when the quantity returns; its API doesn't report that
+        status (5 cards sat hidden Dec 17-27 2026). Sending the Buy It Now setting again makes it Active."""
+        if qty_now == 0:
+            self.set_qty(variant_id, 1, why)
+        m = self.call("GET", f"/merchandising/products/{product_id}") or {}
+        if m.get("active_in_shows"):
+            return  # Carl put it in a show: leave its shop/live setting alone
+        if self.in_shop(product_id) is False:
+            problem(f"Whatnot product {product_id} has its quantity back but couldn't be made Active. "
+                    "Set it to Active in Whatnot Seller Hub > Inventory > Inactive.")
+
 
 # ---------------------------------------------------------------- eBay
 class Ebay:
@@ -578,7 +591,7 @@ def main():
                 l["state"] = "ebay_ended"
                 continue
             if l["state"] in ("hidden_bid", "hidden_error", "hidden_nobin") and wn_qty == 0:
-                act(f"put Whatnot copy of {title} back (eBay {eid} ended unsold)", lambda l=l: wn.set_qty(l["wn_variant"], 1, "ebay-unsold"))
+                act(f"put Whatnot copy of {title} back (eBay {eid} ended unsold)", lambda l=l: wn.put_back(l["wn_product"], l["wn_variant"], 0, "ebay-unsold"))
             else:
                 say(f"- eBay {eid} ({title}) ended unsold; Whatnot copy left as is")
             l["state"] = "whatnot_only"
@@ -604,9 +617,11 @@ def main():
                     lambda l=l, want=want: wn.call("PATCH", f"/products/{l['wn_product']}/variants", {"variants": [{
                         "id": l["wn_variant"], "pricing": {"buy_it_now": {"price": {"amount": str(want), "currency": "USD"}}}}]}))
         if l["state"] in ("hidden_error", "hidden_nobin", "hidden_bid"):
-            if wn_qty == 0:
+            # Also when the quantity is already back: an earlier run may have stopped before making it Active.
+            if wn_qty is not None:
                 act(f"put Whatnot copy of {title} back (eBay {eid} open with Buy It Now, no bids)",
-                    lambda l=l: wn.set_qty(l["wn_variant"], 1, "ebay-ok"), undo=l["state"] == "hidden_error")
+                    lambda l=l, q=wn_qty: wn.put_back(l["wn_product"], l["wn_variant"], q, "ebay-ok"),
+                    undo=l["state"] == "hidden_error")
             l["state"] = "active"
         elif wn_qty == 0 and l["state"] == "active":
             problem(f"Whatnot copy of {title} is at 0 but no Whatnot order was found. Check it; eBay {eid} left open.")
