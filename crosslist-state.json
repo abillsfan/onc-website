@@ -226,9 +226,9 @@
       "since": "2026-12-30T22:13:23Z"
     }
   ],
-  "last_product_scan": "2026-12-30T22:11:22Z",
-  "last_order_check": "2026-12-30T22:13:23Z",
-  "last_run": "2026-12-30T22:13:23Z",
+  "last_product_scan": "2026-12-30T22:13:25Z",
+  "last_order_check": "2026-12-30T22:14:34Z",
+  "last_run": "2026-12-30T22:14:34Z",
   "not_crosslisted": {
     "327426245178": "already has bids",
     "327434138954": "no Buy It Now price",
