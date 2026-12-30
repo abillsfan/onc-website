@@ -59,7 +59,8 @@ $welcome = "$hi\n\n"
          . "Follow the shows:  https://www.whatnot.com/invite/outta_nowhere_cards\n"
          . "Website:           " . ONC_SITE . "/\n"
          . "Facebook:          https://www.facebook.com/profile.php?id=61593196346193\n"
-         . "TikTok:            https://www.tiktok.com/@outta_nowhere_cards\n\n"
+         . "TikTok:            https://www.tiktok.com/@outta_nowhere_cards\n"
+        . "YouTube:           https://www.youtube.com/@outta_nowhere_cards\n\n"
          . "- Outta Nowhere Cards"
          . onc_list_footer($email);
 onc_mail($email, "You're on the list — Outta Nowhere Cards show alerts", $welcome, '', [], onc_list_headers($email));

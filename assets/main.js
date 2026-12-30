@@ -5,7 +5,8 @@
 var ONC_LINKS = {
   whatnot:  "https://www.whatnot.com/invite/outta_nowhere_cards",
   facebook: "https://www.facebook.com/profile.php?id=61593196346193",
-  tiktok:   "https://www.tiktok.com/@outta_nowhere_cards"
+  tiktok:   "https://www.tiktok.com/@outta_nowhere_cards",
+  youtube:  "https://www.youtube.com/@outta_nowhere_cards"
 };
 
 (function () {
@@ -13,6 +14,7 @@ var ONC_LINKS = {
   document.querySelectorAll(".js-whatnot").forEach(function (a) { a.href = ONC_LINKS.whatnot; });
   document.querySelectorAll(".js-facebook").forEach(function (a) { a.href = ONC_LINKS.facebook; });
   document.querySelectorAll(".js-tiktok").forEach(function (a) { a.href = ONC_LINKS.tiktok; });
+  document.querySelectorAll(".js-youtube").forEach(function (a) { a.href = ONC_LINKS.youtube; });
 
   // On Deck: show the lineup card until its show is over, then "stay tuned"
   var lineup = document.querySelector(".ondeck-lineup");
