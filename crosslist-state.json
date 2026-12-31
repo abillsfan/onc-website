@@ -106,14 +106,6 @@
       "since": "2026-12-23T23:12:56Z"
     },
     {
-      "ebay_id": "327523574292",
-      "wn_product": "718190403",
-      "wn_variant": "c273bf43-883f-4005-9c26-ff3f12c5aeb3",
-      "title": "Karoo (001) OP18-001 Op18: the Dominance of God Regular",
-      "state": "active",
-      "since": "2026-12-24T00:58:26Z"
-    },
-    {
       "ebay_id": "327523586435",
       "wn_product": "718196447",
       "wn_variant": "74404960-9388-47f9-a0a4-1eae68bfa289",
@@ -232,11 +224,20 @@
       "title": "One Piece CCG Sleeptids OP18-093 Character Blocker Cost 9 Power 3000",
       "state": "active",
       "since": "2026-12-30T22:16:46Z"
+    },
+    {
+      "ebay_id": "327534643798",
+      "wn_product": "718190403",
+      "wn_variant": "c273bf43-883f-4005-9c26-ff3f12c5aeb3",
+      "title": "Karoo (001) OP18-001 Op18: the Dominance of God Regular",
+      "state": "active",
+      "since": "2026-12-31T00:58:26Z",
+      "previous_ebay_id": "327523574292"
     }
   ],
-  "last_product_scan": "2026-12-30T22:16:48Z",
-  "last_order_check": "2026-12-31T00:17:55Z",
-  "last_run": "2026-12-31T00:17:55Z",
+  "last_product_scan": "2026-12-31T00:35:40Z",
+  "last_order_check": "2026-12-31T00:58:26Z",
+  "last_run": "2026-12-31T00:58:26Z",
   "not_crosslisted": {
     "327426245178": "already has bids",
     "327434138954": "no Buy It Now price",
