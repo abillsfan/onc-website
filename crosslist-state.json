@@ -122,14 +122,6 @@
       "since": "2026-12-24T01:42:25Z"
     },
     {
-      "ebay_id": "327524875606",
-      "wn_product": "718647915",
-      "wn_variant": "5d51742d-3d71-4ead-87ef-8195aa47d541",
-      "title": "2025 Panini RC Auto Mem Trevor Etienne #RSMP-TEE Blue Prizm /149 (AU, MEM, RC)",
-      "state": "active",
-      "since": "2026-12-24T19:04:06Z"
-    },
-    {
       "ebay_id": "327526175591",
       "wn_product": "719059281",
       "wn_variant": "f7d5ec7d-286a-49b2-9d72-7a43d0fcc94a",
@@ -233,11 +225,20 @@
       "state": "active",
       "since": "2026-12-31T00:58:26Z",
       "previous_ebay_id": "327523574292"
+    },
+    {
+      "ebay_id": "327535764851",
+      "wn_product": "718647915",
+      "wn_variant": "5d51742d-3d71-4ead-87ef-8195aa47d541",
+      "title": "2025 Panini RC Auto Mem Trevor Etienne #RSMP-TEE Blue Prizm /149 (AU, MEM, RC)",
+      "state": "active",
+      "since": "2026-12-31T19:04:12Z",
+      "previous_ebay_id": "327524875606"
     }
   ],
   "last_product_scan": "2026-12-31T00:35:40Z",
-  "last_order_check": "2026-12-31T18:17:49Z",
-  "last_run": "2026-12-31T18:17:49Z",
+  "last_order_check": "2026-12-31T19:04:12Z",
+  "last_run": "2026-12-31T19:04:12Z",
   "not_crosslisted": {
     "327426245178": "already has bids",
     "327434138954": "no Buy It Now price",
