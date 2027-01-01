@@ -234,11 +234,19 @@
       "state": "active",
       "since": "2026-12-31T19:04:12Z",
       "previous_ebay_id": "327524875606"
+    },
+    {
+      "ebay_id": "327537267647",
+      "wn_product": "724515602",
+      "wn_variant": "d9d7a885-df33-42a0-9fad-9a46af8fc6d9",
+      "title": "Pokemon Gengar 050/088 Perfect Order Holo Rare",
+      "state": "active",
+      "since": "2027-01-01T16:43:48Z"
     }
   ],
   "last_product_scan": "2026-12-31T00:35:40Z",
-  "last_order_check": "2027-01-01T16:17:50Z",
-  "last_run": "2027-01-01T16:17:50Z",
+  "last_order_check": "2027-01-01T16:43:48Z",
+  "last_run": "2027-01-01T16:43:48Z",
   "not_crosslisted": {
     "327426245178": "already has bids",
     "327434138954": "no Buy It Now price",
