@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T00:15:49Z",
+  "updated": "2027-01-01T16:48:43Z",
   "seller_url": "https://www.ebay.com/sch/i.html?_ssn=cwright181",
   "items": [
     {
@@ -221,6 +221,17 @@
       "buy_it_now": null,
       "fixed": false,
       "ends": "2027-01-07T23:09:50.000Z"
+    },
+    {
+      "id": "327537267647",
+      "title": "Pokemon Gengar 050/088 Perfect Order Holo Rare",
+      "url": "https://www.ebay.com/itm/327537267647",
+      "img": "https://i.ebayimg.com/images/g/DvcAAeSwbVBrN9cO/s-l960.jpg",
+      "price": "$1.25",
+      "bids": 0,
+      "buy_it_now": "$1.25",
+      "fixed": true,
+      "ends": "2027-01-31T16:48:43Z"
     },
     {
       "id": "327534451509",
